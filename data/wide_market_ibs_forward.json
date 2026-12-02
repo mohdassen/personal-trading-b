@@ -8,66 +8,66 @@
   "universe_duplicates_removed": 1,
   "liquidity_filter": "price>=5 and 20d avg dollar volume>=20M",
   "cost_bps_roundtrip": 30.0,
-  "latest_downloaded_market_date": "2026-11-27",
-  "download_error_rate": 0.0169,
+  "latest_downloaded_market_date": "2026-12-01",
+  "download_error_rate": 0.0211,
   "stats": {
-    "trades": 682,
-    "avg_net_return": -0.001153,
-    "win_rate": 0.5073,
-    "profit_factor": 0.922
+    "trades": 701,
+    "avg_net_return": -0.001285,
+    "win_rate": 0.5064,
+    "profit_factor": 0.913
   },
   "pending_entries": [
-    "CI",
-    "BIDU"
+    "ABBV",
+    "TJX",
+    "LEN",
+    "ZTS",
+    "PGR",
+    "NVS",
+    "PM",
+    "KHC",
+    "DLTR",
+    "AZO"
   ],
   "open_positions": [
     "MSFT",
-    "AMZN",
-    "AMD",
-    "GE",
-    "XOM",
-    "ABNB",
-    "NET",
-    "INTU",
-    "MAR",
-    "FDX",
-    "COP",
-    "MPC",
-    "VLO",
-    "PSX",
+    "JPM",
+    "JNJ",
+    "KO",
+    "CRM",
+    "MS",
+    "VRTX",
+    "NKE",
+    "ROST",
     "TMO",
     "MDT",
     "ELV",
-    "ANET",
+    "PNC",
+    "WFC",
+    "COIN",
+    "SAP",
+    "ADBE",
+    "ADSK",
     "TEAM",
-    "DAL",
-    "PM",
+    "TCOM",
     "MNST",
-    "URI"
+    "KR"
   ],
   "pending_exits": [
-    "AMZN",
-    "AMD",
-    "GE",
-    "XOM",
-    "ABNB",
-    "NET",
-    "INTU",
-    "MAR",
-    "FDX",
-    "COP",
-    "MPC",
-    "VLO",
-    "PSX",
-    "ANET",
-    "DAL",
-    "PM",
-    "URI"
+    "CRM",
+    "MS",
+    "NKE",
+    "WFC",
+    "COIN",
+    "SAP",
+    "ADBE",
+    "ADSK",
+    "TCOM"
   ],
   "download_errors": [
     "MMC",
     "BK",
     "SQ",
+    "ROKU",
     "WBD"
   ],
   "states": {
@@ -76,7 +76,7 @@
       "position": null,
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MSFT": {
       "pending_entry": null,
@@ -110,7 +110,7 @@
           "net_return": 0.087234
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NVDA": {
       "pending_entry": null,
@@ -173,18 +173,12 @@
           "net_return": 0.16088
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AMZN": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 260.260009765625
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "AMZN",
@@ -218,9 +212,20 @@
           "exit_price": 271.429993,
           "gross_return": 0.091878,
           "net_return": 0.088878
+        },
+        {
+          "symbol": "AMZN",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 260.26001,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 256.690002,
+          "gross_return": -0.013717,
+          "net_return": -0.016717
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GOOGL": {
       "pending_entry": null,
@@ -305,7 +310,7 @@
           "net_return": 0.032628
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GOOG": {
       "pending_entry": null,
@@ -379,7 +384,7 @@
           "net_return": -0.01516
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "META": {
       "pending_entry": null,
@@ -453,7 +458,7 @@
           "net_return": 0.010375
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AVGO": {
       "pending_entry": null,
@@ -538,7 +543,7 @@
           "net_return": -0.063992
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TSLA": {
       "pending_entry": null,
@@ -601,7 +606,7 @@
           "net_return": 0.021097
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BRK-B": {
       "pending_entry": null,
@@ -620,11 +625,15 @@
           "net_return": -0.001963
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "JPM": {
       "pending_entry": null,
-      "position": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 324.94000244140625
+      },
       "pending_exit": null,
       "trades": [
         {
@@ -661,7 +670,7 @@
           "net_return": -0.081577
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "LLY": {
       "pending_entry": null,
@@ -691,7 +700,7 @@
           "net_return": 0.028283
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "V": {
       "pending_entry": null,
@@ -732,7 +741,7 @@
           "net_return": -0.01978
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MA": {
       "pending_entry": null,
@@ -751,7 +760,7 @@
           "net_return": -0.000932
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NFLX": {
       "pending_entry": null,
@@ -836,14 +845,14 @@
           "net_return": -0.014443
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "COST": {
       "pending_entry": null,
       "position": null,
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "WMT": {
       "pending_entry": null,
@@ -862,7 +871,7 @@
           "net_return": 0.002221
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ORCL": {
       "pending_entry": null,
@@ -936,7 +945,7 @@
           "net_return": 0.070378
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "HD": {
       "pending_entry": null,
@@ -966,18 +975,22 @@
           "net_return": -0.004093
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PG": {
       "pending_entry": null,
       "position": null,
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "JNJ": {
       "pending_entry": null,
-      "position": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 271.6000061035156
+      },
       "pending_exit": null,
       "trades": [
         {
@@ -1014,7 +1027,7 @@
           "net_return": 0.029306
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BAC": {
       "pending_entry": null,
@@ -1077,10 +1090,15 @@
           "net_return": -0.020441
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ABBV": {
-      "pending_entry": null,
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 284.83,
+        "ibs": 0.1665,
+        "lower_band": 285.139
+      },
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -1096,11 +1114,15 @@
           "net_return": -0.000544
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "KO": {
       "pending_entry": null,
-      "position": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 95.19000244140625
+      },
       "pending_exit": null,
       "trades": [
         {
@@ -1126,7 +1148,7 @@
           "net_return": 0.037511
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PLTR": {
       "pending_entry": null,
@@ -1167,12 +1189,18 @@
           "net_return": -0.000998
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CRM": {
       "pending_entry": null,
-      "position": null,
-      "pending_exit": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 191.42999267578125
+      },
+      "pending_exit": {
+        "signal_date": "2026-12-01"
+      },
       "trades": [
         {
           "symbol": "CRM",
@@ -1208,18 +1236,12 @@
           "net_return": -0.003
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AMD": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 476.9200134277344
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "AMD",
@@ -1253,9 +1275,20 @@
           "exit_price": 542.169983,
           "gross_return": 0.058678,
           "net_return": 0.055678
+        },
+        {
+          "symbol": "AMD",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 476.920013,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 434.290009,
+          "gross_return": -0.089386,
+          "net_return": -0.092386
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CSCO": {
       "pending_entry": null,
@@ -1307,18 +1340,12 @@
           "net_return": -0.013341
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GE": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 320.0
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "GE",
@@ -1341,9 +1368,20 @@
           "exit_price": 284.950012,
           "gross_return": -0.028138,
           "net_return": -0.031138
+        },
+        {
+          "symbol": "GE",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 320.0,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 326.0,
+          "gross_return": 0.01875,
+          "net_return": 0.01575
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "IBM": {
       "pending_entry": null,
@@ -1406,7 +1444,7 @@
           "net_return": 0.005631
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CVX": {
       "pending_entry": null,
@@ -1436,18 +1474,12 @@
           "net_return": -0.010133
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "XOM": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-16",
-        "entry_date": "2026-11-17",
-        "entry_price": 167.4600067138672
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "XOM",
@@ -1459,9 +1491,20 @@
           "exit_price": 168.25,
           "gross_return": -0.054775,
           "net_return": -0.057775
+        },
+        {
+          "symbol": "XOM",
+          "signal_date": "2026-11-16",
+          "entry_date": "2026-11-17",
+          "entry_price": 167.460007,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 162.139999,
+          "gross_return": -0.031769,
+          "net_return": -0.034769
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CAT": {
       "pending_entry": null,
@@ -1513,7 +1556,7 @@
           "net_return": 0.046903
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GS": {
       "pending_entry": null,
@@ -1565,12 +1608,18 @@
           "net_return": 0.002469
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MS": {
       "pending_entry": null,
-      "position": null,
-      "pending_exit": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 174.75
+      },
+      "pending_exit": {
+        "signal_date": "2026-12-01"
+      },
       "trades": [
         {
           "symbol": "MS",
@@ -1650,7 +1699,7 @@
           "net_return": 0.045365
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AXP": {
       "pending_entry": null,
@@ -1691,7 +1740,7 @@
           "net_return": -0.009849
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MRK": {
       "pending_entry": null,
@@ -1732,7 +1781,7 @@
           "net_return": 0.019059
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MCD": {
       "pending_entry": null,
@@ -1762,7 +1811,7 @@
           "net_return": -0.01215
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DIS": {
       "pending_entry": null,
@@ -1792,7 +1841,7 @@
           "net_return": 0.026628
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "UBER": {
       "pending_entry": null,
@@ -1822,18 +1871,12 @@
           "net_return": -0.011667
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ABNB": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-17",
-        "entry_date": "2026-11-18",
-        "entry_price": 179.2899932861328
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "ABNB",
@@ -1845,9 +1888,20 @@
           "exit_price": 170.940002,
           "gross_return": 0.02243,
           "net_return": 0.01943
+        },
+        {
+          "symbol": "ABNB",
+          "signal_date": "2026-11-17",
+          "entry_date": "2026-11-18",
+          "entry_price": 179.289993,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 178.679993,
+          "gross_return": -0.003402,
+          "net_return": -0.006402
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BKNG": {
       "pending_entry": null,
@@ -1921,7 +1975,7 @@
           "net_return": 0.003831
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NOW": {
       "pending_entry": null,
@@ -1973,7 +2027,7 @@
           "net_return": -0.018038
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PANW": {
       "pending_entry": null,
@@ -2003,7 +2057,7 @@
           "net_return": -0.081777
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CRWD": {
       "pending_entry": null,
@@ -2033,7 +2087,7 @@
           "net_return": 0.008119
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SNOW": {
       "pending_entry": null,
@@ -2074,7 +2128,7 @@
           "net_return": 0.020356
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DDOG": {
       "pending_entry": null,
@@ -2115,18 +2169,12 @@
           "net_return": -0.04568
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NET": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 299.010009765625
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "NET",
@@ -2149,9 +2197,20 @@
           "exit_price": 277.5,
           "gross_return": 0.03352,
           "net_return": 0.03052
+        },
+        {
+          "symbol": "NET",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 299.01001,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 309.690002,
+          "gross_return": 0.035718,
+          "net_return": 0.032718
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SHOP": {
       "pending_entry": null,
@@ -2170,7 +2229,7 @@
           "net_return": 0.036911
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AMAT": {
       "pending_entry": null,
@@ -2222,7 +2281,7 @@
           "net_return": 0.066568
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MU": {
       "pending_entry": null,
@@ -2274,7 +2333,7 @@
           "net_return": 0.092954
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "QCOM": {
       "pending_entry": null,
@@ -2315,7 +2374,7 @@
           "net_return": -0.017479
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TXN": {
       "pending_entry": null,
@@ -2356,7 +2415,7 @@
           "net_return": -0.016446
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "LRCX": {
       "pending_entry": null,
@@ -2408,7 +2467,7 @@
           "net_return": 0.088032
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "KLAC": {
       "pending_entry": null,
@@ -2460,7 +2519,7 @@
           "net_return": 0.077012
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ADI": {
       "pending_entry": null,
@@ -2501,18 +2560,12 @@
           "net_return": -0.173565
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "INTU": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-25",
-        "entry_date": "2026-11-27",
-        "entry_price": 274.260009765625
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "INTU",
@@ -2546,9 +2599,20 @@
           "exit_price": 271.660004,
           "gross_return": -0.008612,
           "net_return": -0.011612
+        },
+        {
+          "symbol": "INTU",
+          "signal_date": "2026-11-25",
+          "entry_date": "2026-11-27",
+          "entry_price": 274.26001,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 272.869995,
+          "gross_return": -0.005068,
+          "net_return": -0.008068
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ADP": {
       "pending_entry": null,
@@ -2578,7 +2642,7 @@
           "net_return": 0.012132
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ISRG": {
       "pending_entry": null,
@@ -2619,7 +2683,7 @@
           "net_return": -0.00244
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "REGN": {
       "pending_entry": null,
@@ -2649,11 +2713,15 @@
           "net_return": 0.028695
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "VRTX": {
       "pending_entry": null,
-      "position": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 515.0
+      },
       "pending_exit": null,
       "trades": [
         {
@@ -2690,7 +2758,7 @@
           "net_return": 0.039829
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GILD": {
       "pending_entry": null,
@@ -2709,7 +2777,7 @@
           "net_return": 0.021579
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AMGN": {
       "pending_entry": null,
@@ -2739,7 +2807,7 @@
           "net_return": 0.016729
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TMUS": {
       "pending_entry": null,
@@ -2813,7 +2881,7 @@
           "net_return": 0.0214
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CMCSA": {
       "pending_entry": null,
@@ -2854,7 +2922,7 @@
           "net_return": 0.037965
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PEP": {
       "pending_entry": null,
@@ -2895,7 +2963,7 @@
           "net_return": 0.012113
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SBUX": {
       "pending_entry": null,
@@ -2914,12 +2982,18 @@
           "net_return": 0.009279
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NKE": {
       "pending_entry": null,
-      "position": null,
-      "pending_exit": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 35.56999969482422
+      },
+      "pending_exit": {
+        "signal_date": "2026-12-01"
+      },
       "trades": [
         {
           "symbol": "NKE",
@@ -2966,7 +3040,7 @@
           "net_return": 0.018876
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "LOW": {
       "pending_entry": null,
@@ -3007,7 +3081,7 @@
           "net_return": 0.012626
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TGT": {
       "pending_entry": null,
@@ -3026,10 +3100,15 @@
           "net_return": 0.039529
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TJX": {
-      "pending_entry": null,
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 136.33,
+        "ibs": 0.0498,
+        "lower_band": 137.5812
+      },
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -3089,11 +3168,15 @@
           "net_return": 0.008532
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ROST": {
       "pending_entry": null,
-      "position": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 214.75
+      },
       "pending_exit": null,
       "trades": [
         {
@@ -3141,20 +3224,26 @@
           "net_return": -0.026391
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MAR": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 415.0400085449219
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
-      "trades": [],
-      "last_processed": "2026-11-27"
+      "position": null,
+      "pending_exit": null,
+      "trades": [
+        {
+          "symbol": "MAR",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 415.040009,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 421.01001,
+          "gross_return": 0.014384,
+          "net_return": 0.011384
+        }
+      ],
+      "last_processed": "2026-12-01"
     },
     "CMG": {
       "pending_entry": null,
@@ -3217,7 +3306,7 @@
           "net_return": 0.080215
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "YUM": {
       "pending_entry": null,
@@ -3236,7 +3325,7 @@
           "net_return": -0.003746
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DHI": {
       "pending_entry": null,
@@ -3299,10 +3388,15 @@
           "net_return": -0.001498
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "LEN": {
-      "pending_entry": null,
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 80.26,
+        "ibs": 0.0583,
+        "lower_band": 80.669
+      },
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -3362,7 +3456,7 @@
           "net_return": 0.000455
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PHM": {
       "pending_entry": null,
@@ -3403,7 +3497,7 @@
           "net_return": -0.021304
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NEE": {
       "pending_entry": null,
@@ -3433,7 +3527,7 @@
           "net_return": -0.006766
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DUK": {
       "pending_entry": null,
@@ -3452,7 +3546,7 @@
           "net_return": 0.002812
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SO": {
       "pending_entry": null,
@@ -3471,14 +3565,14 @@
           "net_return": 0.010069
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AEP": {
       "pending_entry": null,
       "position": null,
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "EXC": {
       "pending_entry": null,
@@ -3497,7 +3591,7 @@
           "net_return": 0.005441
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CEG": {
       "pending_entry": null,
@@ -3549,7 +3643,7 @@
           "net_return": 0.022863
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "VST": {
       "pending_entry": null,
@@ -3612,7 +3706,7 @@
           "net_return": -0.015061
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ETN": {
       "pending_entry": null,
@@ -3686,7 +3780,7 @@
           "net_return": 0.06241
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "HON": {
       "pending_entry": null,
@@ -3716,7 +3810,7 @@
           "net_return": -0.000268
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "RTX": {
       "pending_entry": null,
@@ -3746,7 +3840,7 @@
           "net_return": 0.033294
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "LMT": {
       "pending_entry": null,
@@ -3787,7 +3881,7 @@
           "net_return": -0.039496
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NOC": {
       "pending_entry": null,
@@ -3839,7 +3933,7 @@
           "net_return": -0.015984
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GD": {
       "pending_entry": null,
@@ -3869,7 +3963,7 @@
           "net_return": -0.058542
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BA": {
       "pending_entry": null,
@@ -3943,7 +4037,7 @@
           "net_return": -0.009211
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DE": {
       "pending_entry": null,
@@ -3995,7 +4089,7 @@
           "net_return": -0.018618
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "UNP": {
       "pending_entry": null,
@@ -4025,7 +4119,7 @@
           "net_return": 0.015322
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "UPS": {
       "pending_entry": null,
@@ -4055,18 +4149,12 @@
           "net_return": 0.00283
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "FDX": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 310.20001220703125
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "FDX",
@@ -4089,9 +4177,20 @@
           "exit_price": 318.369995,
           "gross_return": 0.017157,
           "net_return": 0.014157
+        },
+        {
+          "symbol": "FDX",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 310.200012,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 312.0,
+          "gross_return": 0.005803,
+          "net_return": 0.002803
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "WM": {
       "pending_entry": null,
@@ -4132,7 +4231,7 @@
           "net_return": 0.037752
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "RSG": {
       "pending_entry": null,
@@ -4151,7 +4250,7 @@
           "net_return": -0.021864
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "LIN": {
       "pending_entry": null,
@@ -4170,7 +4269,7 @@
           "net_return": 0.010468
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "APD": {
       "pending_entry": null,
@@ -4211,7 +4310,7 @@
           "net_return": 0.001817
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SHW": {
       "pending_entry": null,
@@ -4241,7 +4340,7 @@
           "net_return": 0.021579
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ECL": {
       "pending_entry": null,
@@ -4260,7 +4359,7 @@
           "net_return": 0.019621
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "FCX": {
       "pending_entry": null,
@@ -4312,7 +4411,7 @@
           "net_return": 0.069746
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NUE": {
       "pending_entry": null,
@@ -4353,7 +4452,7 @@
           "net_return": -0.0691
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "STLD": {
       "pending_entry": null,
@@ -4394,18 +4493,12 @@
           "net_return": -0.039767
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "COP": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-23",
-        "entry_date": "2026-11-24",
-        "entry_price": 132.75
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "COP",
@@ -4428,9 +4521,20 @@
           "exit_price": 138.649994,
           "gross_return": -0.032314,
           "net_return": -0.035314
+        },
+        {
+          "symbol": "COP",
+          "signal_date": "2026-11-23",
+          "entry_date": "2026-11-24",
+          "entry_price": 132.75,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 138.220001,
+          "gross_return": 0.041205,
+          "net_return": 0.038205
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "EOG": {
       "pending_entry": null,
@@ -4471,7 +4575,7 @@
           "net_return": 0.023901
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SLB": {
       "pending_entry": null,
@@ -4501,7 +4605,7 @@
           "net_return": -0.03535
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "OXY": {
       "pending_entry": null,
@@ -4542,18 +4646,12 @@
           "net_return": 0.002169
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MPC": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-19",
-        "entry_date": "2026-11-20",
-        "entry_price": 366.0899963378906
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "MPC",
@@ -4576,20 +4674,25 @@
           "exit_price": 378.130005,
           "gross_return": -0.138597,
           "net_return": -0.141597
+        },
+        {
+          "symbol": "MPC",
+          "signal_date": "2026-11-19",
+          "entry_date": "2026-11-20",
+          "entry_price": 366.089996,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 362.899994,
+          "gross_return": -0.008714,
+          "net_return": -0.011714
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "VLO": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 337.739990234375
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "VLO",
@@ -4612,20 +4715,25 @@
           "exit_price": 346.079987,
           "gross_return": -0.020242,
           "net_return": -0.023242
+        },
+        {
+          "symbol": "VLO",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 337.73999,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 333.450012,
+          "gross_return": -0.012702,
+          "net_return": -0.015702
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PSX": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 241.80999755859375
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "PSX",
@@ -4659,9 +4767,20 @@
           "exit_price": 246.309998,
           "gross_return": -0.00957,
           "net_return": -0.01257
+        },
+        {
+          "symbol": "PSX",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 241.809998,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 245.039993,
+          "gross_return": 0.013358,
+          "net_return": 0.010358
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "KMI": {
       "pending_entry": null,
@@ -4691,7 +4810,7 @@
           "net_return": -0.051265
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "WMB": {
       "pending_entry": null,
@@ -4754,7 +4873,7 @@
           "net_return": -0.014849
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TMO": {
       "pending_entry": null,
@@ -4765,7 +4884,7 @@
       },
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DHR": {
       "pending_entry": null,
@@ -4795,7 +4914,7 @@
           "net_return": -0.005216
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ABT": {
       "pending_entry": null,
@@ -4858,7 +4977,7 @@
           "net_return": -0.018433
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MDT": {
       "pending_entry": null,
@@ -4881,7 +5000,7 @@
           "net_return": -0.011317
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SYK": {
       "pending_entry": null,
@@ -4911,7 +5030,7 @@
           "net_return": -0.008474
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BSX": {
       "pending_entry": null,
@@ -4963,14 +5082,14 @@
           "net_return": 0.021706
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "EW": {
       "pending_entry": null,
       "position": null,
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "UNH": {
       "pending_entry": null,
@@ -4989,7 +5108,7 @@
           "net_return": -0.034869
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ELV": {
       "pending_entry": null,
@@ -5023,7 +5142,7 @@
           "net_return": 0.045418
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CVS": {
       "pending_entry": null,
@@ -5064,15 +5183,10 @@
           "net_return": -0.014237
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CI": {
-      "pending_entry": {
-        "signal_date": "2026-11-27",
-        "close": 272.12,
-        "ibs": 0.0151,
-        "lower_band": 283.589
-      },
+      "pending_entry": null,
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -5119,9 +5233,20 @@
           "exit_price": 276.850006,
           "gross_return": -0.025931,
           "net_return": -0.028931
+        },
+        {
+          "symbol": "CI",
+          "signal_date": "2026-11-27",
+          "entry_date": "2026-11-30",
+          "entry_price": 272.0,
+          "exit_signal_date": "2026-11-30",
+          "exit_date": "2026-12-01",
+          "exit_price": 272.98999,
+          "gross_return": 0.00364,
+          "net_return": 0.00064
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "HUM": {
       "pending_entry": null,
@@ -5151,7 +5276,7 @@
           "net_return": 0.006243
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PFE": {
       "pending_entry": null,
@@ -5170,7 +5295,7 @@
           "net_return": -0.013719
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BMY": {
       "pending_entry": null,
@@ -5200,10 +5325,15 @@
           "net_return": 0.008995
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ZTS": {
-      "pending_entry": null,
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 79.04,
+        "ibs": 0.1983,
+        "lower_band": 80.0218
+      },
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -5252,7 +5382,7 @@
           "net_return": 0.001644
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CB": {
       "pending_entry": null,
@@ -5271,10 +5401,15 @@
           "net_return": 0.013787
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PGR": {
-      "pending_entry": null,
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 226.57,
+        "ibs": 0.1742,
+        "lower_band": 228.535
+      },
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -5290,7 +5425,7 @@
           "net_return": 0.006525
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ALL": {
       "pending_entry": null,
@@ -5331,7 +5466,7 @@
           "net_return": -0.005411
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TRV": {
       "pending_entry": null,
@@ -5350,7 +5485,7 @@
           "net_return": 0.031017
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MMC": {
       "pending_entry": null,
@@ -5364,7 +5499,7 @@
       "position": null,
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SCHW": {
       "pending_entry": null,
@@ -5416,7 +5551,7 @@
           "net_return": 0.002603
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BLK": {
       "pending_entry": null,
@@ -5446,7 +5581,7 @@
           "net_return": -0.039764
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SPGI": {
       "pending_entry": null,
@@ -5476,7 +5611,7 @@
           "net_return": 0.003904
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ICE": {
       "pending_entry": null,
@@ -5506,7 +5641,7 @@
           "net_return": 0.012604
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CME": {
       "pending_entry": null,
@@ -5536,7 +5671,7 @@
           "net_return": 0.034123
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "COF": {
       "pending_entry": null,
@@ -5599,7 +5734,7 @@
           "net_return": -0.017176
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "USB": {
       "pending_entry": null,
@@ -5629,11 +5764,15 @@
           "net_return": -0.031377
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PNC": {
       "pending_entry": null,
-      "position": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 225.9199981689453
+      },
       "pending_exit": null,
       "trades": [
         {
@@ -5670,7 +5809,7 @@
           "net_return": -0.015774
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TFC": {
       "pending_entry": null,
@@ -5711,7 +5850,7 @@
           "net_return": -0.030582
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BK": {
       "pending_entry": null,
@@ -5781,12 +5920,18 @@
           "net_return": -0.045591
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "WFC": {
       "pending_entry": null,
-      "position": null,
-      "pending_exit": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 81.98999786376953
+      },
+      "pending_exit": {
+        "signal_date": "2026-12-01"
+      },
       "trades": [
         {
           "symbol": "WFC",
@@ -5822,7 +5967,7 @@
           "net_return": -0.017938
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PYPL": {
       "pending_entry": null,
@@ -5841,7 +5986,7 @@
           "net_return": 0.009993
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SQ": {
       "pending_entry": null,
@@ -5852,8 +5997,14 @@
     },
     "COIN": {
       "pending_entry": null,
-      "position": null,
-      "pending_exit": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 110.94999694824219
+      },
+      "pending_exit": {
+        "signal_date": "2026-12-01"
+      },
       "trades": [
         {
           "symbol": "COIN",
@@ -5922,7 +6073,7 @@
           "net_return": -0.024541
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "HOOD": {
       "pending_entry": null,
@@ -6018,7 +6169,7 @@
           "net_return": 0.030417
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "RBLX": {
       "pending_entry": null,
@@ -6070,7 +6221,7 @@
           "net_return": 0.166143
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DASH": {
       "pending_entry": null,
@@ -6122,7 +6273,7 @@
           "net_return": -0.00749
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "RDDT": {
       "pending_entry": null,
@@ -6196,7 +6347,7 @@
           "net_return": 0.023155
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ARM": {
       "pending_entry": null,
@@ -6259,7 +6410,7 @@
           "net_return": 0.07951
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SMCI": {
       "pending_entry": null,
@@ -6344,18 +6495,12 @@
           "net_return": 0.129802
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ANET": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 186.22500610351562
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "ANET",
@@ -6378,9 +6523,20 @@
           "exit_price": 167.350006,
           "gross_return": -0.01905,
           "net_return": -0.02205
+        },
+        {
+          "symbol": "ANET",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 186.225006,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 178.720001,
+          "gross_return": -0.040301,
+          "net_return": -0.043301
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DELL": {
       "pending_entry": null,
@@ -6421,7 +6577,7 @@
           "net_return": -0.0548
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "HPE": {
       "pending_entry": null,
@@ -6462,7 +6618,7 @@
           "net_return": -0.113084
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "HPQ": {
       "pending_entry": null,
@@ -6503,7 +6659,7 @@
           "net_return": 0.017629
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ACN": {
       "pending_entry": null,
@@ -6544,12 +6700,18 @@
           "net_return": -0.045048
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SAP": {
       "pending_entry": null,
-      "position": null,
-      "pending_exit": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 206.1199951171875
+      },
+      "pending_exit": {
+        "signal_date": "2026-12-01"
+      },
       "trades": [
         {
           "symbol": "SAP",
@@ -6574,12 +6736,18 @@
           "net_return": -0.115948
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ADBE": {
       "pending_entry": null,
-      "position": null,
-      "pending_exit": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 224.52999877929688
+      },
+      "pending_exit": {
+        "signal_date": "2026-12-01"
+      },
       "trades": [
         {
           "symbol": "ADBE",
@@ -6637,12 +6805,18 @@
           "net_return": 0.009539
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ADSK": {
       "pending_entry": null,
-      "position": null,
-      "pending_exit": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 239.36000061035156
+      },
+      "pending_exit": {
+        "signal_date": "2026-12-01"
+      },
       "trades": [
         {
           "symbol": "ADSK",
@@ -6667,7 +6841,7 @@
           "net_return": 0.026944
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CDNS": {
       "pending_entry": null,
@@ -6730,7 +6904,7 @@
           "net_return": -0.051781
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SNPS": {
       "pending_entry": null,
@@ -6782,7 +6956,7 @@
           "net_return": -0.029046
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "FTNT": {
       "pending_entry": null,
@@ -6812,7 +6986,7 @@
           "net_return": -0.011424
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ZS": {
       "pending_entry": null,
@@ -6853,7 +7027,7 @@
           "net_return": 0.042479
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TEAM": {
       "pending_entry": null,
@@ -6864,7 +7038,7 @@
       },
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MDB": {
       "pending_entry": null,
@@ -6938,7 +7112,7 @@
           "net_return": -0.010968
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "OKTA": {
       "pending_entry": null,
@@ -6979,7 +7153,7 @@
           "net_return": 0.143233
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DOCU": {
       "pending_entry": null,
@@ -6998,7 +7172,7 @@
           "net_return": 0.041999
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TWLO": {
       "pending_entry": null,
@@ -7028,7 +7202,7 @@
           "net_return": 0.029744
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TTD": {
       "pending_entry": null,
@@ -7069,7 +7243,7 @@
           "net_return": 0.031732
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "APP": {
       "pending_entry": null,
@@ -7132,7 +7306,7 @@
           "net_return": -0.018544
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SPOT": {
       "pending_entry": null,
@@ -7173,7 +7347,7 @@
           "net_return": 0.054821
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ROKU": {
       "pending_entry": null,
@@ -7199,7 +7373,7 @@
       "position": null,
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "WBD": {
       "pending_entry": null,
@@ -7280,7 +7454,7 @@
           "net_return": 0.009227
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GM": {
       "pending_entry": null,
@@ -7321,7 +7495,7 @@
           "net_return": -0.016988
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "RIVN": {
       "pending_entry": null,
@@ -7417,14 +7591,14 @@
           "net_return": 0.012483
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "LCID": {
       "pending_entry": null,
       "position": null,
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CCL": {
       "pending_entry": null,
@@ -7443,7 +7617,7 @@
           "net_return": -0.008704
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "RCL": {
       "pending_entry": null,
@@ -7473,7 +7647,7 @@
           "net_return": 0.006645
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NCLH": {
       "pending_entry": null,
@@ -7492,18 +7666,12 @@
           "net_return": -0.03376
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DAL": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-17",
-        "entry_date": "2026-11-18",
-        "entry_price": 84.37000274658203
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "DAL",
@@ -7515,9 +7683,20 @@
           "exit_price": 80.010002,
           "gross_return": -0.005761,
           "net_return": -0.008761
+        },
+        {
+          "symbol": "DAL",
+          "signal_date": "2026-11-17",
+          "entry_date": "2026-11-18",
+          "entry_price": 84.370003,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 84.5,
+          "gross_return": 0.001541,
+          "net_return": -0.001459
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "UAL": {
       "pending_entry": null,
@@ -7569,7 +7748,7 @@
           "net_return": 0.008941
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AAL": {
       "pending_entry": null,
@@ -7632,7 +7811,7 @@
           "net_return": 0.000994
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "LUV": {
       "pending_entry": null,
@@ -7662,7 +7841,7 @@
           "net_return": 0.0267
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "EXPE": {
       "pending_entry": null,
@@ -7703,12 +7882,18 @@
           "net_return": 0.003608
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TCOM": {
       "pending_entry": null,
-      "position": null,
-      "pending_exit": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 41.220001220703125
+      },
+      "pending_exit": {
+        "signal_date": "2026-12-01"
+      },
       "trades": [
         {
           "symbol": "TCOM",
@@ -7766,7 +7951,7 @@
           "net_return": -0.01799
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MELI": {
       "pending_entry": null,
@@ -7840,7 +8025,7 @@
           "net_return": -0.009057
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SE": {
       "pending_entry": null,
@@ -7925,7 +8110,7 @@
           "net_return": 0.008105
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PDD": {
       "pending_entry": null,
@@ -7977,7 +8162,7 @@
           "net_return": -0.01503
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BABA": {
       "pending_entry": null,
@@ -8073,7 +8258,7 @@
           "net_return": 0.048838
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "JD": {
       "pending_entry": null,
@@ -8136,15 +8321,10 @@
           "net_return": -0.019828
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "BIDU": {
-      "pending_entry": {
-        "signal_date": "2026-11-27",
-        "close": 63.49,
-        "ibs": 0.1411,
-        "lower_band": 72.924
-      },
+      "pending_entry": null,
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -8213,9 +8393,20 @@
           "exit_price": 66.720001,
           "gross_return": 0.026146,
           "net_return": 0.023146
+        },
+        {
+          "symbol": "BIDU",
+          "signal_date": "2026-11-27",
+          "entry_date": "2026-11-30",
+          "entry_price": 64.400002,
+          "exit_signal_date": "2026-11-30",
+          "exit_date": "2026-12-01",
+          "exit_price": 65.129997,
+          "gross_return": 0.011335,
+          "net_return": 0.008335
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NVO": {
       "pending_entry": null,
@@ -8256,7 +8447,7 @@
           "net_return": -0.026374
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AZN": {
       "pending_entry": null,
@@ -8308,10 +8499,15 @@
           "net_return": -0.031193
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "NVS": {
-      "pending_entry": null,
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 148.81,
+        "ibs": 0.0739,
+        "lower_band": 153.725
+      },
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -8349,7 +8545,7 @@
           "net_return": 0.017191
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "SNY": {
       "pending_entry": null,
@@ -8401,7 +8597,7 @@
           "net_return": 0.163087
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "UL": {
       "pending_entry": null,
@@ -8442,7 +8638,7 @@
           "net_return": -0.022833
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DEO": {
       "pending_entry": null,
@@ -8483,18 +8679,17 @@
           "net_return": 0.028003
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PM": {
-      "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-16",
-        "entry_date": "2026-11-17",
-        "entry_price": 194.69000244140625
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 179.74,
+        "ibs": 0.0899,
+        "lower_band": 187.075
       },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "PM",
@@ -8506,9 +8701,20 @@
           "exit_price": 197.490005,
           "gross_return": -0.000961,
           "net_return": -0.003961
+        },
+        {
+          "symbol": "PM",
+          "signal_date": "2026-11-16",
+          "entry_date": "2026-11-17",
+          "entry_price": 194.690002,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 187.979996,
+          "gross_return": -0.034465,
+          "net_return": -0.037465
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MO": {
       "pending_entry": null,
@@ -8538,7 +8744,7 @@
           "net_return": 0.02071
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MDLZ": {
       "pending_entry": null,
@@ -8557,10 +8763,15 @@
           "net_return": -0.008517
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "KHC": {
-      "pending_entry": null,
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 24.81,
+        "ibs": 0.2308,
+        "lower_band": 25.0837
+      },
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -8587,7 +8798,7 @@
           "net_return": -0.003
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GIS": {
       "pending_entry": null,
@@ -8617,14 +8828,14 @@
           "net_return": 0.029296
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CL": {
       "pending_entry": null,
       "position": null,
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "KMB": {
       "pending_entry": null,
@@ -8665,7 +8876,7 @@
           "net_return": 0.016938
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "EL": {
       "pending_entry": null,
@@ -8706,7 +8917,7 @@
           "net_return": -0.008667
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MNST": {
       "pending_entry": null,
@@ -8740,7 +8951,7 @@
           "net_return": 0.039091
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CELH": {
       "pending_entry": null,
@@ -8781,7 +8992,7 @@
           "net_return": -0.029351
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DG": {
       "pending_entry": null,
@@ -8800,10 +9011,15 @@
           "net_return": 0.045744
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "DLTR": {
-      "pending_entry": null,
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 142.59,
+        "ibs": 0.1541,
+        "lower_band": 143.151
+      },
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -8819,14 +9035,18 @@
           "net_return": 0.023165
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "KR": {
       "pending_entry": null,
-      "position": null,
+      "position": {
+        "signal_date": "2026-11-30",
+        "entry_date": "2026-12-01",
+        "entry_price": 67.30999755859375
+      },
       "pending_exit": null,
       "trades": [],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ACI": {
       "pending_entry": null,
@@ -8867,7 +9087,7 @@
           "net_return": -0.03636
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ORLY": {
       "pending_entry": null,
@@ -8886,10 +9106,15 @@
           "net_return": -0.007479
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "AZO": {
-      "pending_entry": null,
+      "pending_entry": {
+        "signal_date": "2026-12-01",
+        "close": 3220.99,
+        "ibs": 0.1539,
+        "lower_band": 3240.8638
+      },
       "position": null,
       "pending_exit": null,
       "trades": [
@@ -8905,7 +9130,7 @@
           "net_return": 0.011762
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GPC": {
       "pending_entry": null,
@@ -8957,7 +9182,7 @@
           "net_return": -0.002667
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ODFL": {
       "pending_entry": null,
@@ -8987,7 +9212,7 @@
           "net_return": -0.010341
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "FAST": {
       "pending_entry": null,
@@ -9006,18 +9231,12 @@
           "net_return": 0.017952
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "URI": {
       "pending_entry": null,
-      "position": {
-        "signal_date": "2026-11-20",
-        "entry_date": "2026-11-23",
-        "entry_price": 1027.260009765625
-      },
-      "pending_exit": {
-        "signal_date": "2026-11-27"
-      },
+      "position": null,
+      "pending_exit": null,
       "trades": [
         {
           "symbol": "URI",
@@ -9029,9 +9248,20 @@
           "exit_price": 1125.109985,
           "gross_return": 0.071737,
           "net_return": 0.068737
+        },
+        {
+          "symbol": "URI",
+          "signal_date": "2026-11-20",
+          "entry_date": "2026-11-23",
+          "entry_price": 1027.26001,
+          "exit_signal_date": "2026-11-27",
+          "exit_date": "2026-11-30",
+          "exit_price": 1065.0,
+          "gross_return": 0.036738,
+          "net_return": 0.033738
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PWR": {
       "pending_entry": null,
@@ -9061,7 +9291,7 @@
           "net_return": -0.025645
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "GWW": {
       "pending_entry": null,
@@ -9080,7 +9310,7 @@
           "net_return": -0.033433
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ITW": {
       "pending_entry": null,
@@ -9121,7 +9351,7 @@
           "net_return": -0.008134
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "EMR": {
       "pending_entry": null,
@@ -9140,7 +9370,7 @@
           "net_return": -0.005228
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "MMM": {
       "pending_entry": null,
@@ -9181,7 +9411,7 @@
           "net_return": -0.000162
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "JCI": {
       "pending_entry": null,
@@ -9222,7 +9452,7 @@
           "net_return": -0.052023
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CARR": {
       "pending_entry": null,
@@ -9274,7 +9504,7 @@
           "net_return": -0.014355
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "TT": {
       "pending_entry": null,
@@ -9337,7 +9567,7 @@
           "net_return": -0.014176
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PH": {
       "pending_entry": null,
@@ -9389,7 +9619,7 @@
           "net_return": -0.00455
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "ROK": {
       "pending_entry": null,
@@ -9441,7 +9671,7 @@
           "net_return": -0.028895
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "IR": {
       "pending_entry": null,
@@ -9471,7 +9701,7 @@
           "net_return": 0.065218
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "CMI": {
       "pending_entry": null,
@@ -9534,7 +9764,7 @@
           "net_return": -0.041313
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     },
     "PCAR": {
       "pending_entry": null,
@@ -9586,7 +9816,7 @@
           "net_return": 0.007132
         }
       ],
-      "last_processed": "2026-11-27"
+      "last_processed": "2026-12-01"
     }
   },
   "integrity": "append-only state; frozen metadata checked; duplicate trades rejected; prior fills/trades are never recomputed from later historical revisions"
