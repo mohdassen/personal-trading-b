@@ -6,7 +6,7 @@
   "mode": "FORWARD_SHADOW_ONLY_NO_ORDERS",
   "live_execution": "LOCKED",
   "status": "TIMEBOX_EXPIRED_NO_PROOF",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "symbols": [
     "QQQ",
     "TSLA",
@@ -289,8 +289,13 @@
     },
     {
       "symbol": "NOW",
-      "last_decision": "EXIT_FILLED_SHADOW",
-      "pending_entry": null,
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-07",
+        "close": 83.489998,
+        "lower_band": 84.141998,
+        "ibs": 0.118496
+      },
       "pending_exit": null,
       "open_position": null,
       "trades": [
