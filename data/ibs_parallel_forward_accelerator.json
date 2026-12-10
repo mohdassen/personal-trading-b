@@ -6,7 +6,7 @@
   "mode": "FORWARD_SHADOW_ONLY_NO_ORDERS",
   "live_execution": "LOCKED",
   "status": "TIMEBOX_EXPIRED_NO_PROOF",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "symbols": [
     "QQQ",
     "TSLA",
@@ -34,16 +34,16 @@
     "deadline": "2026-11-06"
   },
   "overall": {
-    "trades": 44,
-    "avg_net_return": -0.006269,
-    "win_rate": 0.5227,
-    "profit_factor": 0.612
+    "trades": 45,
+    "avg_net_return": -0.005737,
+    "win_rate": 0.5333,
+    "profit_factor": 0.637
   },
   "unique_symbols_with_closed_trades": 13,
   "cluster_evidence": {
-    "unique_signal_clusters": 26,
-    "avg_cluster_return": -0.008288,
-    "cluster_profit_factor": 0.457,
+    "unique_signal_clusters": 27,
+    "avg_cluster_return": -0.007327,
+    "cluster_profit_factor": 0.502,
     "max_cluster_drawdown": 0.2497,
     "clusters": [
       {
@@ -175,6 +175,11 @@
         "signal_date": "2026-11-23",
         "symbols": 1,
         "cluster_return": 0.003831
+      },
+      {
+        "signal_date": "2026-12-07",
+        "symbols": 1,
+        "cluster_return": 0.017657
       }
     ]
   },
@@ -235,8 +240,13 @@
     },
     {
       "symbol": "TSLA",
-      "last_decision": "EXIT_FILLED_SHADOW",
-      "pending_entry": null,
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-09",
+        "close": 349.019989,
+        "lower_band": 388.738,
+        "ibs": 0.065232
+      },
       "pending_exit": null,
       "open_position": null,
       "trades": [
@@ -289,16 +299,10 @@
     },
     {
       "symbol": "NOW",
-      "last_decision": "EXIT_NEXT_OPEN",
+      "last_decision": "EXIT_FILLED_SHADOW",
       "pending_entry": null,
-      "pending_exit": {
-        "signal_date": "2026-12-08"
-      },
-      "open_position": {
-        "signal_date": "2026-12-07",
-        "entry_date": "2026-12-08",
-        "entry_price": 83.75
-      },
+      "pending_exit": null,
+      "open_position": null,
       "trades": [
         {
           "symbol": "NOW",
@@ -335,6 +339,15 @@
           "exit_date": "2026-11-24",
           "gross_return": -0.015038,
           "net_return": -0.018038
+        },
+        {
+          "symbol": "NOW",
+          "signal_date": "2026-12-07",
+          "entry_date": "2026-12-08",
+          "exit_signal_date": "2026-12-08",
+          "exit_date": "2026-12-09",
+          "gross_return": 0.020657,
+          "net_return": 0.017657
         }
       ]
     },
