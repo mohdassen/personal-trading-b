@@ -3,9 +3,14 @@
   "frozen_rule_version": "2026-09-18-r1",
   "epoch": "2026-09-18",
   "mode": "FORWARD_SHADOW_ONLY_NO_ORDERS",
-  "as_of": "2026-12-09",
-  "last_decision": "EXIT_FILLED_SHADOW",
-  "pending_entry": null,
+  "as_of": "2026-12-10",
+  "last_decision": "BUY_NEXT_OPEN",
+  "pending_entry": {
+    "signal_date": "2026-12-10",
+    "signal_close": 632.599976,
+    "lower_band": 634.110962,
+    "ibs": 0.036477
+  },
   "pending_exit": null,
   "open_position": null,
   "realized_trade_count": 5,
@@ -65,14 +70,14 @@
     }
   ],
   "latest_bar": {
-    "date": "2026-12-09",
-    "open": 646.679993,
-    "high": 655.390015,
-    "low": 641.400024,
-    "close": 653.690002,
-    "lower_band": 635.329962,
-    "ibs": 0.878484,
-    "sma300": 660.657591
+    "date": "2026-12-10",
+    "open": 646.710022,
+    "high": 657.429993,
+    "low": 631.659973,
+    "close": 632.599976,
+    "lower_band": 634.110962,
+    "ibs": 0.036477,
+    "sma300": 660.764831
   },
   "rules": {
     "entry": "after close: Close < 10-day high - 2.5 * 25-day average range AND IBS < 0.30; shadow fill next open",

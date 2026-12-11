@@ -6,7 +6,7 @@
   "mode": "FORWARD_SHADOW_ONLY_NO_ORDERS",
   "live_execution": "LOCKED",
   "status": "TIMEBOX_EXPIRED_NO_PROOF",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "symbols": [
     "QQQ",
     "TSLA",
@@ -186,8 +186,13 @@
   "states": [
     {
       "symbol": "QQQ",
-      "last_decision": "EXIT_FILLED_SHADOW",
-      "pending_entry": null,
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-10",
+        "close": 632.599976,
+        "lower_band": 634.110962,
+        "ibs": 0.036477
+      },
       "pending_exit": null,
       "open_position": null,
       "trades": [
@@ -240,15 +245,16 @@
     },
     {
       "symbol": "TSLA",
-      "last_decision": "BUY_NEXT_OPEN",
-      "pending_entry": {
-        "signal_date": "2026-12-09",
-        "close": 349.019989,
-        "lower_band": 388.738,
-        "ibs": 0.065232
+      "last_decision": "EXIT_NEXT_OPEN",
+      "pending_entry": null,
+      "pending_exit": {
+        "signal_date": "2026-12-10"
       },
-      "pending_exit": null,
-      "open_position": null,
+      "open_position": {
+        "signal_date": "2026-12-09",
+        "entry_date": "2026-12-10",
+        "entry_price": 349.29998779296875
+      },
       "trades": [
         {
           "symbol": "TSLA",
@@ -299,8 +305,13 @@
     },
     {
       "symbol": "NOW",
-      "last_decision": "EXIT_FILLED_SHADOW",
-      "pending_entry": null,
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-10",
+        "close": 79.949997,
+        "lower_band": 84.449998,
+        "ibs": 0.033826
+      },
       "pending_exit": null,
       "open_position": null,
       "trades": [
@@ -380,8 +391,13 @@
     },
     {
       "symbol": "CRWD",
-      "last_decision": "EXIT_FILLED_SHADOW",
-      "pending_entry": null,
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-10",
+        "close": 234.570007,
+        "lower_band": 241.528897,
+        "ibs": 0.075529
+      },
       "pending_exit": null,
       "open_position": null,
       "trades": [
@@ -479,8 +495,13 @@
     },
     {
       "symbol": "NET",
-      "last_decision": "EXIT_FILLED_SHADOW",
-      "pending_entry": null,
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-10",
+        "close": 330.869995,
+        "lower_band": 338.645883,
+        "ibs": 0.020557
+      },
       "pending_exit": null,
       "open_position": null,
       "trades": [
@@ -533,8 +554,13 @@
     },
     {
       "symbol": "UBER",
-      "last_decision": "EXIT_FILLED_SHADOW",
-      "pending_entry": null,
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-10",
+        "close": 60.549999,
+        "lower_band": 62.231402,
+        "ibs": 0.041236
+      },
       "pending_exit": null,
       "open_position": null,
       "trades": [
