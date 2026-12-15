@@ -6,7 +6,7 @@
   "mode": "FORWARD_SHADOW_ONLY_NO_ORDERS",
   "live_execution": "LOCKED",
   "status": "TIMEBOX_EXPIRED_NO_PROOF",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "symbols": [
     "QQQ",
     "TSLA",
@@ -34,16 +34,16 @@
     "deadline": "2026-11-06"
   },
   "overall": {
-    "trades": 46,
-    "avg_net_return": -0.005894,
-    "win_rate": 0.5217,
-    "profit_factor": 0.626
+    "trades": 51,
+    "avg_net_return": -0.00291,
+    "win_rate": 0.549,
+    "profit_factor": 0.805
   },
   "unique_symbols_with_closed_trades": 13,
   "cluster_evidence": {
-    "unique_signal_clusters": 28,
-    "avg_cluster_return": -0.007529,
-    "cluster_profit_factor": 0.486,
+    "unique_signal_clusters": 30,
+    "avg_cluster_return": -0.004897,
+    "cluster_profit_factor": 0.646,
     "max_cluster_drawdown": 0.2497,
     "clusters": [
       {
@@ -185,22 +185,31 @@
         "signal_date": "2026-12-09",
         "symbols": 1,
         "cluster_return": -0.012963
+      },
+      {
+        "signal_date": "2026-12-10",
+        "symbols": 3,
+        "cluster_return": -0.005065000000000001
+      },
+      {
+        "signal_date": "2026-12-11",
+        "symbols": 2,
+        "cluster_return": 0.068951
       }
     ]
   },
   "states": [
     {
       "symbol": "QQQ",
-      "last_decision": "EXIT_NEXT_OPEN",
-      "pending_entry": null,
-      "pending_exit": {
-        "signal_date": "2026-12-11"
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-15",
+        "close": 632.783325,
+        "lower_band": 636.807965,
+        "ibs": 0.250387
       },
-      "open_position": {
-        "signal_date": "2026-12-10",
-        "entry_date": "2026-12-11",
-        "entry_price": 633.6500244140625
-      },
+      "pending_exit": null,
+      "open_position": null,
       "trades": [
         {
           "symbol": "QQQ",
@@ -246,13 +255,27 @@
           "exit_date": "2026-11-23",
           "gross_return": 0.02683,
           "net_return": 0.02383
+        },
+        {
+          "symbol": "QQQ",
+          "signal_date": "2026-12-10",
+          "entry_date": "2026-12-11",
+          "exit_signal_date": "2026-12-11",
+          "exit_date": "2026-12-14",
+          "gross_return": 0.012515,
+          "net_return": 0.009515
         }
       ]
     },
     {
       "symbol": "TSLA",
-      "last_decision": "EXIT_FILLED_SHADOW",
-      "pending_entry": null,
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-15",
+        "close": 369.970001,
+        "lower_band": 392.118002,
+        "ibs": 0.067972
+      },
       "pending_exit": null,
       "open_position": null,
       "trades": [
@@ -314,16 +337,15 @@
     },
     {
       "symbol": "NOW",
-      "last_decision": "EXIT_NEXT_OPEN",
-      "pending_entry": null,
-      "pending_exit": {
-        "signal_date": "2026-12-11"
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-15",
+        "close": 76.940002,
+        "lower_band": 81.627464,
+        "ibs": 0.047153
       },
-      "open_position": {
-        "signal_date": "2026-12-10",
-        "entry_date": "2026-12-11",
-        "entry_price": 79.18000030517578
-      },
+      "pending_exit": null,
+      "open_position": null,
       "trades": [
         {
           "symbol": "NOW",
@@ -369,6 +391,15 @@
           "exit_date": "2026-12-09",
           "gross_return": 0.020657,
           "net_return": 0.017657
+        },
+        {
+          "symbol": "NOW",
+          "signal_date": "2026-12-10",
+          "entry_date": "2026-12-11",
+          "exit_signal_date": "2026-12-11",
+          "exit_date": "2026-12-14",
+          "gross_return": -0.034731,
+          "net_return": -0.037731
         }
       ]
     },
@@ -432,13 +463,8 @@
     },
     {
       "symbol": "SNOW",
-      "last_decision": "BUY_NEXT_OPEN",
-      "pending_entry": {
-        "signal_date": "2026-12-11",
-        "close": 265.0,
-        "lower_band": 269.800395,
-        "ibs": 0.172775
-      },
+      "last_decision": "EXIT_FILLED_SHADOW",
+      "pending_entry": null,
       "pending_exit": null,
       "open_position": null,
       "trades": [
@@ -468,18 +494,22 @@
           "exit_date": "2026-11-24",
           "gross_return": 0.023356,
           "net_return": 0.020356
+        },
+        {
+          "symbol": "SNOW",
+          "signal_date": "2026-12-11",
+          "entry_date": "2026-12-14",
+          "exit_signal_date": "2026-12-14",
+          "exit_date": "2026-12-15",
+          "gross_return": 0.065281,
+          "net_return": 0.062281
         }
       ]
     },
     {
       "symbol": "DDOG",
-      "last_decision": "BUY_NEXT_OPEN",
-      "pending_entry": {
-        "signal_date": "2026-12-11",
-        "close": 165.350006,
-        "lower_band": 172.967702,
-        "ibs": 0.197235
-      },
+      "last_decision": "EXIT_FILLED_SHADOW",
+      "pending_entry": null,
       "pending_exit": null,
       "open_position": null,
       "trades": [
@@ -509,6 +539,15 @@
           "exit_date": "2026-11-17",
           "gross_return": -0.04268,
           "net_return": -0.04568
+        },
+        {
+          "symbol": "DDOG",
+          "signal_date": "2026-12-11",
+          "entry_date": "2026-12-14",
+          "exit_signal_date": "2026-12-14",
+          "exit_date": "2026-12-15",
+          "gross_return": 0.078621,
+          "net_return": 0.075621
         }
       ]
     },
@@ -572,16 +611,15 @@
     },
     {
       "symbol": "UBER",
-      "last_decision": "EXIT_NEXT_OPEN",
-      "pending_entry": null,
-      "pending_exit": {
-        "signal_date": "2026-12-11"
+      "last_decision": "BUY_NEXT_OPEN",
+      "pending_entry": {
+        "signal_date": "2026-12-15",
+        "close": 58.68,
+        "lower_band": 61.823877,
+        "ibs": 0.090498
       },
-      "open_position": {
-        "signal_date": "2026-12-10",
-        "entry_date": "2026-12-11",
-        "entry_price": 59.91999816894531
-      },
+      "pending_exit": null,
+      "open_position": null,
       "trades": [
         {
           "symbol": "UBER",
@@ -600,6 +638,15 @@
           "exit_date": "2026-11-23",
           "gross_return": -0.008667,
           "net_return": -0.011667
+        },
+        {
+          "symbol": "UBER",
+          "signal_date": "2026-12-10",
+          "entry_date": "2026-12-11",
+          "exit_signal_date": "2026-12-11",
+          "exit_date": "2026-12-14",
+          "gross_return": 0.016021,
+          "net_return": 0.013021
         }
       ]
     },
