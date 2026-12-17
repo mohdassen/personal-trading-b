@@ -3,6 +3,102 @@
   "frozen_rule_version": "2026-09-18-r1",
   "epoch": "2026-09-18",
   "mode": "FORWARD_SHADOW_ONLY_NO_ORDERS",
-  "status": "WAITING_FOR_FIRST_POST_EPOCH_COMPLETED_DAILY_BAR",
+  "as_of": "2026-12-15",
+  "last_decision": "BUY_NEXT_OPEN",
+  "pending_entry": {
+    "signal_date": "2026-12-15",
+    "signal_close": 626.530029,
+    "lower_band": 636.378967,
+    "ibs": 0.01474
+  },
+  "pending_exit": null,
+  "open_position": null,
+  "realized_trade_count": 6,
+  "realized_win_rate": 0.5,
+  "realized_avg_net_return_30bps": 0.004085,
+  "realized_profit_factor": 2.18,
+  "realized_trades": [
+    {
+      "signal_date": "2026-10-14",
+      "entry_date": "2026-10-15",
+      "entry_price": 718.549988,
+      "exit_signal_date": "2026-10-21",
+      "exit_date": "2026-10-22",
+      "exit_price": 713.609985,
+      "gross_return": -0.006875,
+      "net_return_30bps": -0.009875
+    },
+    {
+      "signal_date": "2026-11-02",
+      "entry_date": "2026-11-03",
+      "entry_price": 684.390015,
+      "exit_signal_date": "2026-11-04",
+      "exit_date": "2026-11-05",
+      "exit_price": 683.119995,
+      "gross_return": -0.001856,
+      "net_return_30bps": -0.004856
+    },
+    {
+      "signal_date": "2026-11-06",
+      "entry_date": "2026-11-09",
+      "entry_price": 662.640015,
+      "exit_signal_date": "2026-11-09",
+      "exit_date": "2026-11-10",
+      "exit_price": 672.539978,
+      "gross_return": 0.01494,
+      "net_return_30bps": 0.01194
+    },
+    {
+      "signal_date": "2026-11-16",
+      "entry_date": "2026-11-17",
+      "entry_price": 663.049988,
+      "exit_signal_date": "2026-11-17",
+      "exit_date": "2026-11-18",
+      "exit_price": 661.030029,
+      "gross_return": -0.003046,
+      "net_return_30bps": -0.006046
+    },
+    {
+      "signal_date": "2026-11-19",
+      "entry_date": "2026-11-20",
+      "entry_price": 638.840027,
+      "exit_signal_date": "2026-11-20",
+      "exit_date": "2026-11-23",
+      "exit_price": 655.97998,
+      "gross_return": 0.02683,
+      "net_return_30bps": 0.02383
+    },
+    {
+      "signal_date": "2026-12-10",
+      "entry_date": "2026-12-11",
+      "entry_price": 633.650024,
+      "exit_signal_date": "2026-12-11",
+      "exit_date": "2026-12-14",
+      "exit_price": 641.580017,
+      "gross_return": 0.012515,
+      "net_return_30bps": 0.009515
+    }
+  ],
+  "latest_bar": {
+    "date": "2026-12-15",
+    "open": 637.320007,
+    "high": 639.22998,
+    "low": 626.340027,
+    "close": 626.530029,
+    "lower_band": 636.378967,
+    "ibs": 0.01474,
+    "sma300": 661.067417
+  },
+  "rules": {
+    "entry": "after close: Close < 10-day high - 2.5 * 25-day average range AND IBS < 0.30; shadow fill next open",
+    "exit": "after close: Close > prior-day High OR Close < SMA300; shadow fill next open",
+    "cost_assumption_bps_roundtrip": 30.0
+  },
+  "promotion_gate": {
+    "minimum_closed_forward_trades": 30,
+    "minimum_profit_factor": 1.2,
+    "minimum_avg_net_return": 0.0,
+    "maximum_allowed_drawdown_note": "must be reviewed from chronological equity curve before any real-money approval"
+  },
   "live_execution": "LOCKED"
 }
