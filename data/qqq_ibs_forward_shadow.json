@@ -3,20 +3,15 @@
   "frozen_rule_version": "2026-09-18-r1",
   "epoch": "2026-09-18",
   "mode": "FORWARD_SHADOW_ONLY_NO_ORDERS",
-  "as_of": "2026-12-15",
-  "last_decision": "BUY_NEXT_OPEN",
-  "pending_entry": {
-    "signal_date": "2026-12-15",
-    "signal_close": 626.530029,
-    "lower_band": 636.378967,
-    "ibs": 0.01474
-  },
+  "as_of": "2026-12-17",
+  "last_decision": "EXIT_FILLED_SHADOW",
+  "pending_entry": null,
   "pending_exit": null,
   "open_position": null,
-  "realized_trade_count": 6,
-  "realized_win_rate": 0.5,
-  "realized_avg_net_return_30bps": 0.004085,
-  "realized_profit_factor": 2.18,
+  "realized_trade_count": 7,
+  "realized_win_rate": 0.5714,
+  "realized_avg_net_return_30bps": 0.006529,
+  "realized_profit_factor": 3.2,
   "realized_trades": [
     {
       "signal_date": "2026-10-14",
@@ -77,17 +72,27 @@
       "exit_price": 641.580017,
       "gross_return": 0.012515,
       "net_return_30bps": 0.009515
+    },
+    {
+      "signal_date": "2026-12-15",
+      "entry_date": "2026-12-16",
+      "entry_price": 635.359985,
+      "exit_signal_date": "2026-12-16",
+      "exit_date": "2026-12-17",
+      "exit_price": 650.731995,
+      "gross_return": 0.024194,
+      "net_return_30bps": 0.021194
     }
   ],
   "latest_bar": {
-    "date": "2026-12-15",
-    "open": 637.320007,
-    "high": 639.22998,
-    "low": 626.340027,
-    "close": 626.530029,
-    "lower_band": 636.378967,
-    "ibs": 0.01474,
-    "sma300": 661.067417
+    "date": "2026-12-17",
+    "open": 650.731995,
+    "high": 667.679993,
+    "low": 650.190002,
+    "close": 667.390015,
+    "lower_band": 628.021997,
+    "ibs": 0.98342,
+    "sma300": 661.387638
   },
   "rules": {
     "entry": "after close: Close < 10-day high - 2.5 * 25-day average range AND IBS < 0.30; shadow fill next open",
