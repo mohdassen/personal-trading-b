@@ -6,7 +6,7 @@
   "mode": "FORWARD_SHADOW_ONLY_NO_ORDERS",
   "live_execution": "LOCKED",
   "status": "TIMEBOX_EXPIRED_NO_PROOF",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "symbols": [
     "QQQ",
     "TSLA",
@@ -34,16 +34,16 @@
     "deadline": "2026-11-06"
   },
   "overall": {
-    "trades": 56,
-    "avg_net_return": -0.001113,
-    "win_rate": 0.5893,
-    "profit_factor": 0.918
+    "trades": 57,
+    "avg_net_return": -8.7e-05,
+    "win_rate": 0.5965,
+    "profit_factor": 0.994
   },
   "unique_symbols_with_closed_trades": 13,
   "cluster_evidence": {
     "unique_signal_clusters": 31,
-    "avg_cluster_return": -0.004004,
-    "cluster_profit_factor": 0.697,
+    "avg_cluster_return": -0.003672,
+    "cluster_profit_factor": 0.722,
     "max_cluster_drawdown": 0.2497,
     "clusters": [
       {
@@ -188,8 +188,8 @@
       },
       {
         "signal_date": "2026-12-10",
-        "symbols": 4,
-        "cluster_return": 0.005891
+        "symbols": 5,
+        "cluster_return": 0.0162196
       },
       {
         "signal_date": "2026-12-11",
@@ -199,7 +199,7 @@
       {
         "signal_date": "2026-12-15",
         "symbols": 4,
-        "cluster_return": 0.0118365
+        "cluster_return": 0.011798
       }
     ]
   },
@@ -271,8 +271,8 @@
           "entry_date": "2026-12-16",
           "exit_signal_date": "2026-12-16",
           "exit_date": "2026-12-17",
-          "gross_return": 0.024194,
-          "net_return": 0.021194
+          "gross_return": 0.024081,
+          "net_return": 0.021081
         }
       ]
     },
@@ -343,8 +343,8 @@
           "entry_date": "2026-12-16",
           "exit_signal_date": "2026-12-16",
           "exit_date": "2026-12-17",
-          "gross_return": 0.00424,
-          "net_return": 0.00124
+          "gross_return": 0.004199,
+          "net_return": 0.001199
         }
       ]
     },
@@ -449,16 +449,10 @@
     },
     {
       "symbol": "CRWD",
-      "last_decision": "EXIT_NEXT_OPEN",
+      "last_decision": "EXIT_FILLED_SHADOW",
       "pending_entry": null,
-      "pending_exit": {
-        "signal_date": "2026-12-17"
-      },
-      "open_position": {
-        "signal_date": "2026-12-10",
-        "entry_date": "2026-12-11",
-        "entry_price": 233.00999450683594
-      },
+      "pending_exit": null,
+      "open_position": null,
       "trades": [
         {
           "symbol": "CRWD",
@@ -477,6 +471,15 @@
           "exit_date": "2026-11-19",
           "gross_return": 0.011119,
           "net_return": 0.008119
+        },
+        {
+          "symbol": "CRWD",
+          "signal_date": "2026-12-10",
+          "entry_date": "2026-12-11",
+          "exit_signal_date": "2026-12-17",
+          "exit_date": "2026-12-18",
+          "gross_return": 0.060534,
+          "net_return": 0.057534
         }
       ]
     },
